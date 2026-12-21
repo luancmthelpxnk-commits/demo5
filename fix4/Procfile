@@ -1,0 +1,1 @@
+web: : "${G7_SETUP_TOKEN:?Set G7_SETUP_TOKEN}" && exec uvicorn server:app --host 0.0.0.0 --port "${PORT:-8080}" --proxy-headers --forwarded-allow-ips="${FORWARDED_ALLOW_IPS:-127.0.0.1}" --limit-concurrency 100 --timeout-keep-alive 15
